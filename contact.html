@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stubhub</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800&family=Kaushan+Script&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- <div class="dis_header">
+      <p><strong>Disclaimer:-</strong> We Are Secondary marketplace, not a box office or venue. Ticket prices may be above or below face value.</p>
+      <a href="#" class="btn-head">ok</a>
+    </div>
+    <div class="head-font">
+        <p>For your event’s refund or credit eligibility Call us our Tollfree +1-000-000-0000</p>
+      </div>
+    <div class="head-three">
+      <p>TickestWay is the world's top destination for ticket buyers and resellers. Prices may be higher or lower than face value.</p>
+    </div> -->
+
+    <header class="nav-header">
+    <div class="navbar navbar-expand-lg navbar-light  bg-white">
+        <div class="container">
+          <a href="index.html" class="navbar-brand logo-wd">
+            <h3 class="mb-0 section-title-h4">Stubhub</h3>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-center" id="navbarResponsive">
+            <ul class="navbar-nav navbar-nav-2 ms-md-auto" >
+              <li class="nav-item dropdown">
+                <a class="nav-link" href="index.html">Home <span class="caret"></span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="dvocacy.html">Advocacy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="faqs.html">Faqs</a>
+              </li>
+             
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact Us</a>
+              </li>
+              <li class="nav-item">
+                <a class=" btn btn-outline-dark" href="help.html">Get Help</a>
+              </li>
+            </ul>
+            
+          </div>
+        </div>
+      </div>
+    </header>
+    
+
+    
+    
+
+    <style>
+  .rich-section {
+  padding: 40px 0;
+}
+
+.contact-info h6 {
+  font-size: 16px;
+}
+
+.rating-info img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+}
+
+.search-form input {
+  flex-grow: 1;
+}
+
+.company-list {
+  list-style: none;
+  padding: 0;
+}
+
+.company-list li {
+  padding: 5px 0;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .contact-info,
+  .rating-info,
+  .company-contacts {
+    /* text-align: center; */
+  }
+  
+  .search-form {
+    flex-direction: column;
+  }
+  
+  .search-form button {
+    width: 100%;
+  }
+}
+
+.search-box {
+  position: relative;
+  width: 100%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 40px 10px 15px; /* Right padding for icon space */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #333;
+}
+.bg-gray {
+  background-color: #f0f0f0; /* Light Gray Color */
+  padding: 20px; /* Adds space inside the column */
+  border-radius: 5px; /* Optional: Makes edges rounded */
+}
+
+.most-popular ul {
+  padding: 0;
+  list-style: none;
+}
+
+.popular-item {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Space between image and text */
+}
+
+.popular-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.popular-item p {
+  margin: 0;
+  flex: 1;
+}
+
+.faq-section {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+        .faq-item {
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: bold;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            font-size: 14px;
+        }
+</style>
+
+<section class="customer-service">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-8 col-12">
+        <h1>Contact the Stubhub Report</h1>
+        <p>Here’s how to reach the Stubhub Report if you have a question, comment or problem.</p>
+
+        <h5>If you have a problem with a company</h5>
+        <p>If you’re having trouble with a business — any business — and you’ve hit a dead end, we’re here to help. <strong>Our consumer advocacy team at Stubhub Advocacy investigates problems and finds solutions.</strong> There is no charge for our advocacy.</p>
+      </div>
+      <div class="col-md-4 col-12">
+        <div class="support-box p-3">
+          <h5>What's Your Problem?</h5>
+          <p>The Stubhub Report is supported by Stubhub Advocacy, a nonprofit organization that offers free advice and advocacy for consumers. If you need help with any problem, please contact us through this form. We’re always here to help.</p>
+          <a href="help.html" class="btn btn-outline-dark d-block text-center">Help</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="rich-section">
+  <div class="container">
+    <div class="row">
+      <!-- Contact Information -->
+      <div class="col-md-8 col-12 mb-4">
+        
+        <ul>
+          <li><b>For immediate help.</b> Check out the Stubhub Advocacy Facebook group, where we have a team of advocates who can answer your questions quickly.</li>
+          <li><b>FAQs:</b> Before submitting, check our frequently asked questions to see if your question has already been answered.</li>
+          <li><b>Submit your case:</b> Visit our consumer advocacy site to share the details of your case.</li>
+        </ul>
+
+        <strong>If you have a news tip</strong>
+        <p class="mt-5 mb-4">At the Stubhub Report, our mission is simple: We hold companies and institutions accountable, ensuring that consumers like you get the treatment you deserve. To do this, we rely on one thing: evidence.</p>
+
+        <p class="mt-5 mb-4">Have you encountered a troubling situation that needs attention? Do you have a tip for a story we should investigate? Are there documents, emails, or other materials that could help us uncover the truth?</p>
+
+        <a href="#" class="text-dark mt-5 mb-4"><u>Contact us securely and confidentially now through Proton Mail.</u></a>
+
+        <h4 class="mt-5 mb-4">If you want to reach Christopher Stubhub</h4>
+
+        <p class="mt-5 mb-4">Fill out the form below to get in touch directly with Christopher Stubhub. Fill out the form below to get in touch directly with Christopher Stubhub. Note: Please do not use this form for business pitches or other commercial offers.</p>
+      </div>
+
+     
+     
+
+      <!-- Company Contacts -->
+      <div class="col-md-4 col-12 bg-gray">
+        <div class="company-contacts">
+          <h3>Company Contacts</h3>
+          <p>We publish the names and emails of customer service managers. Check out our directory.</p>
+          
+          <!-- Search Box with Icon Inside -->
+          <div class="search-box">
+            <input type="search" placeholder="Search Company Contacts" class="form-control">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          </div>
+
+          <ul class="company-list mt-3">
+            <li><i class="fa-regular fa-user"></i> Uber</li>
+            <hr>
+            <li><i class="fa-regular fa-user"></i> Lyft</li>
+            <hr>
+            <li><i class="fa-regular fa-user"></i> PayPal</li>
+            <hr>
+            <li><i class="fa-regular fa-user"></i> Amazon</li>
+            <hr>
+            <li><i class="fa-regular fa-user"></i> Airbnb</li>
+            <hr>
+            <li><i class="fa-regular fa-user"></i> Uber</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5">
+  <div class="container">
+    <div class="row">    
+      <div class="col-md-8">
+        <div>
+          <h3>Contact</h3>
+          
+          <form action="">
+            <div class="form-group mb-4">
+              <label for="">Name</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="form-group mb-4">
+              <label for="">Email</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="form-group mb-4">
+              <label for="">Subject</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="form-floating">
+              <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
+              <label for="floatingTextarea">Comments</label>
+            </div>
+            <div class="mb-5 mt-4">
+              <a href="" class="btn btn-dark">submit</a>
+            </div>
+          </form>
+          
+          <p>You can also reach Stubhub by email or call him at (202) 370-7934. Or you can join him on social media:</p>
+
+          <ul>
+            <li>Facebook</li>
+            <li>Instagram</li>
+            <li>LinkedIn</li>
+            <li>X</li>
+          </ul>
+        
+        </div>
+
+      </div>
+
+
+
+    <div class="col-md-4">
+      <div>
+        <h3>Subscribe to our free newsletter</h3>
+        <p>Check out Stubhub Advocacy Today, our free, daily newsletter with links to your favorite commentary, tips and news about consumer advocacy. You’ll also connect with other readers who want to make the world a better place.</p>
+        <form action="">
+          <div class="form-group mb-3">
+            <label for="">Name</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="form-group mb-3">
+            <label for="">Email</label>
+            <input type="email" class="form-control" required>
+          </div>
+          <div class="mb-5">
+            <a href="#" class="btn btn-outline-dark text-center">Submit</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- Most Popular Section -->
+      <div class="most-popular">
+        <h3>Most Popular</h3>
+        <ul>
+          <li class="popular-item">
+            <img src="assets/images/angry-server.jpg" alt="">
+            <p>Some Americans have stopped tipping. Should you, too?</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/why.webp" alt="">
+            <p>Why does everyone want to get off the plane first? It’s exit envy!</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/which.webp" alt="">
+            <p>Which hotel amenities do you really want? You won’t believe it!</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/how.webp" alt="">
+            <p>How do you get out of a $28,000 timeshare mistake? Definitely not like this</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="most-popular">
+        <h3 class="mt-4 mb-3">Ultimate Guides</h3>
+        <ul>
+          <li class="popular-item">
+            <img src="assets/images/u1.webp" alt="">
+            <p>The ultimate guide to finding your lost luggage</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/u2.jpg" alt="">
+            <p>Here’s your insider guide to spring break travel in 2025</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/u3.jpg" alt="">
+            <p>Here’s your ultimate guide to holiday travel</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/u4.jpg" alt="">
+            <p>Eat this! The ultimate guide to travel food</p>
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="most-popular">
+        <h3 class="mt-4 mb-4">Advocacy</h3>
+        <ul>
+          <li class="popular-item">
+            <img src="assets/images/a1.webp" alt="">
+            <p>
+            Airbnb canceled my booking, locked my account — and kept my money!</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/ad2.webp" alt="">
+            <p>A Booking.com booking blunder! Can I get a full refund for this flight?</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/ad3.webp" alt="">
+            <p>Hertz ran out of cars. Why is Booking.com keeping $65 for my rental?</p>
+          </li>
+          <hr>
+          <li class="popular-item">
+            <img src="assets/images/ad4.webp" alt="">
+            <p>A SIM swapping nightmare leads to a $3,809 bill from Best Buy. Can Chase help?</p>
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="most-popular">
+        <h3 class="mt-4 mb-3">More from Stubhub Confidential</h3>
+        <h6>Consumer Alert: Is the Consumer Financial Protection Bureau dead?</h6>
+        <p>February 10, 2025 <br>
+        by Christopher Stubhub</p>
+        <p>The U.S. government has cut funding to the watchdog agency, effectively shutting it down. What does that mean for you?</p>
+      
+        <hr>
+        <h6>Is the travel industry profiting from smoking?</h6>
+        <p>February 9, 2025 <br>
+          by Christopher Stubhub</p>
+        <p>Those smoke-free promises have gone up in smoke in some places. Now you'll pay to light up — or worse.</p>
+
+        <hr>
+
+        <h6>A cap credit on card interest rates?</h6>
+        <p>February 7, 2025 <br>
+        by Christopher Stubhub</p>
+        <p>A bipartisan Senate bill would limit interest rates to 10 percent. Maybe it's time to have an honest conversation about credit cards.</p>
+
+        <hr>
+
+        <h6>Consumer Alert: A blanket of snow can lead to this common car rental scam</h6>
+        <p>February 3, 2025 <br>
+        by Christopher Stubhub</p>
+        <p>Don't get dinged by one of the oldest "gotchas" in the rental playbook.</p>
+
+        <hr>
+
+        <h6>Are you the worst passenger on the plane?</h6>
+        <p>February 2, 2025 <br>
+        by Christopher Stubhub</p>
+        <p>You are if you do this, but here's how to avoid it</p>
+
+      </div>
+
+
+    </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<style>
+    .social-icons a
+    {
+        margin-right:10px;
+    }
+    
+    .jBamDn {
+    padding-left: 8px;
+    flex: 1 1 0%;
+    }
+    footer
+    {
+        padding:40px 0px 0px 0px;
+    }
+    .subfooter
+    {
+        margin-top:0px;
+    }
+    .hidden-call
+    {
+        display:none;
+    }
+    .dwAhtN
+    {
+        display:flex;
+        align-items:center;
+        margin-bottom:10px;
+    }
+    .jSYvfE
+    {
+        padding:0px;
+        margin:0px;
+    }
+    .fZwugx
+    {
+        margin-bottom:15px;
+    }
+    .jBamDn
+    {
+        margin-bottom:0px;
+    }
+    @media screen and (max-width: 600px) 
+    {
+        .hidden-call
+        {
+            display:flex;
+            background-size: cover;
+            position: fixed;
+            bottom: 0px;
+            width: 100%;
+            right: 10px;
+        }
+            .dwAhtN {
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 16px;
+        letter-spacing: 0px;
+        }
+    }
+</style>
+
+<!-- Footer -->
+<footer class="text-lg-start bg-footer">
+        
+      <section class="fot-pd">
+        <div class="container text-md-start">
+         
+          <div class="row mt-3">
+         
+          
+
+            <div class="col-md-4 col-lg-4 col-xl-4  mb-md-0 mb-4">
+              
+              <h6 class="text-uppercase fw-bold mb-4">
+                What’s Your Problem?
+              </h6>
+              
+              <p class="res-p">If you have a consumer problem, please contact our team at Stubhub Advocacy through this form. We’re always here to help. Our help is free.</p>
+              <a href="help.html" class="btn btn-outline-dark mb-4">Get Help</a>
+            </div>
+    
+            <div class="col-md-4 col-lg-4 col-xl-4  mb-md-0 mb-4">
+              
+              <h6 class="text-uppercase fw-bold mb-4">
+                 Our Newsletter
+              </h6>
+              
+              <p class="res-p">Check out Stubhub Advocacy Today, our free, daily newsletter with links to your favorite commentary, tips and news about consumer advocacy. Did we mention it's free?</p>
+              <a href="newsletter.html" class="btn btn-outline-dark mb-4">Sign Up</a>
+            </div>
+            
+          
+    
+            
+            <div class="col-md-4 col-lg-4 col-xl-4  mb-md-0 mb-4">
+              
+              <h6 class="text-uppercase fw-bold mb-4">
+                What's This Site?
+              </h6>
+              
+              <p class="res-p">The Stubhub Report is a consumer news site supported by Stubhub Advocacy, a nonprofit organization that offers free advice and advocacy for consumers.</p>
+              <a href="corporate.html" class="btn btn-outline-dark mb-4">Join us</a>
+            </div>
+            
+          </div>
+         
+        </div>
+      </section>
+      
+
+
+     
+      <div class="text-center footer-text">
+          Copyright @ 2025 Stubhub| Privacy Policy.
+      </div>
+     
+    </footer>
+  
+  
+   
+  
+  <!-- <div class="row hidden-call">
+      <a href="tel:+1000-000-0000" style="width:100%; padding:10px; background-color:#242424; border:0px; color:white; text-align:center; " >
+          <div class="col-sm-6" style="width:45%; float:left;">
+              <button style="width:100%; background-color:#48dc48; font-size:18px; color: white; type="button" class="btn" ><i style="" class="fa fa-phone faa-ring animated  "></i>Call Now</button>
+          </div>
+          <div class="col-sm-6" style="width:45%; float:right;">
+            <button style="width: 100%;background-color: #ce3131; font-size: 18px;   color: white;" type="button" class="btn ">Book Now</button>
+          </div>
+      </a>
+  </div> -->
+  
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/custom.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js" ></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script>
+    jQuery("#owl-1").owlCarousel({
+        autoplay: true,
+        lazyLoad: true,
+        loop: true,
+        margin: 0,
+        responsiveClass: true,
+        autoHeight: false,
+        autoplayTimeout: 3000,
+        smartSpeed: 800,
+        nav: false,
+        responsive: {
+            0: {
+                items: 1
+            },
+            350: {
+                items: 1
+            },
+            600: {
+                items: 1
+            },
+            768: {
+                items: 1
+            },
+            1024: {
+                items: 1
+            }
+
+            // 1366: {
+            //     items: 4
+            // }
+        }
+    });
+    </script>
+</body>
+</html>
